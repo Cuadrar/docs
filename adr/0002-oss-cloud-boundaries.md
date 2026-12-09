@@ -1,6 +1,7 @@
 # ADR-0002: Define Open-Source and Cloud Responsibilities
 
 - **Status:** Accepted
+- **Amended by:** ADR-0008 (MVP Implications: agent first, Cloud and Kubernetes collector deferred)
 - **Date:** 2026-10-10
 - **Decision Makers:** Cuadrar Maintainers
 

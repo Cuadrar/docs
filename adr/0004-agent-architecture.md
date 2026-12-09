@@ -1,6 +1,7 @@
 # ADR-0004: Define Agent Architecture
 
 - **Status:** Proposed
+- **Amended by:** ADR-0008 (MVP scope: Kafka collector first; Kubernetes Deployment not the only mode)
 - **Date:** 2026-10-10
 - **Decision Makers:** Cuadrar Maintainers
 

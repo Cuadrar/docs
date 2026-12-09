@@ -1,6 +1,7 @@
 # ADR-0005: Define Cloud Ingestion Architecture
 
 - **Status:** Proposed
+- **Note:** Not part of the initial MVP, see ADR-0008
 - **Date:** 2026-10-10
 - **Decision Makers:** Cuadrar Maintainers
 
