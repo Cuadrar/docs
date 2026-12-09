@@ -28,8 +28,13 @@ ADR-0001, ADR-0002 and ADR-0004 name Kubernetes events as the first integration 
 - Delivery to a remote service (ADR-0003) is not exercised in the initial MVP; the semantics remain the target for the `cuadrar` output.
 - Reading from Kafka brings its own failure modes that must be specified before implementation: rebalances, duplicates, out-of-order across partitions, consumer lag, broker unavailable.
 
+## Observation, privacy and correlation
+
+7. **Observation mode:** the initial collector reads messages from selected topics. Consumer-group lag is a possible later addition and is not part of the initial MVP.
+8. **Privacy:** by default the collector reads headers, key and metadata (topic, partition, offset, timestamp). Payload fields are read only when named in the configuration as a correlation key or a condition. Other payload content is not kept and not sent anywhere.
+9. **Correlation key:** taken from a header, the message key, or a JSON payload path, as configured. Other encodings are out of scope for the initial MVP. The rule format that uses the key is a public contract and requires its own ADR (assertion DSL).
+
 ## Open questions
 
-- Observation mode: consume topics, read consumer-group lag, or both.
-- Privacy: how much of the message (headers, key, selected payload fields) is read and what leaves the customer environment.
-- How a correlation key is extracted from a Kafka message (header, key, payload field). Likely a separate ADR together with the assertion DSL.
+- Behavior on rebalance and on offsets reset by an operator.
+- Handling of messages that cannot be parsed (count and skip, or surface as an observation).
