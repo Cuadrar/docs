@@ -1,0 +1,34 @@
+name: Task
+description: A unit of work: one issue, one branch, one PR
+labels: ["status:needs-grill"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: One or two sentences. What changes for the user and why.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Related ADR numbers and issues. Public repos - no pricing, customers or Cloud details.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: "- [ ] "
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test cases
+      description: Happy path and failure cases (duplicate, out-of-order, missing event, downstream unavailable, restart).
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
