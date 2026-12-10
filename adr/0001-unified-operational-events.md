@@ -1,6 +1,7 @@
 # ADR-0001: Adopt Unified Operational Events as the Core Data Model
 
 **Status:** Proposed  
+**Amended by:** ADR-0008 (MVP Implications: first source is Kafka)  
 **Date:** 2026-10-10  
 **Decision Makers:** Cuadrar Maintainers
 
